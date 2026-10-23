@@ -4,6 +4,7 @@ Spatial computing, shaders and OpenUSD on Apple platforms, built to work for eve
 
 ## 🛠️ Current Work
 
+- **[Shapemoss](https://shapemoss.com)** - Metal accelerated SDF illustration tool 
 - **[Deconstructed](https://github.com/elkraneo/Deconstructed)** — open-source Reality Composer Pro clone built with SwiftUI + TCA, documented in a [9-part blog series](https://elkraneo.com/deconstructing-reality-composer-pro-intro/) reverse-engineering RCP from document types to viewports to inspector components
 - **[Deconstructed3](https://github.com/elkraneo/Deconstructed3)** — natural successor of Deconstructed based on the next major release of RCP3
 - **[The Green Spurt](https://reality2713.com/thegreenspurt)** — spatial computing experience
