@@ -56,7 +56,7 @@ OpenUSD · RealityKit · visionOS · Swift/SwiftUI · Accessibility · The Compo
 <img src="https://img.shields.io/badge/mastodon-@elkraneo-6364FF?style=flat&logo=mastodon&logoColor=white"/>
 </a>
 
-<a href="https://bsky.app/profile/elkraneo.com">
+<a href="https://bsky.app/profile/elkraneo.bsky.social">
 <img src="https://img.shields.io/badge/bluesky-@elkraneo-0085ff?style=flat&logo=bluesky&logoColor=white"/>
 </a>
 
