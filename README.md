@@ -5,16 +5,16 @@ Spatial computing, shaders and OpenUSD on Apple platforms, built to work for eve
 ## 🛠️ Current Work
 
 - **[Shapemoss](https://shapemoss.com)** - Metal accelerated SDF illustration tool 
-- **[Deconstructed](https://github.com/elkraneo/Deconstructed)** — open-source Reality Composer Pro clone built with SwiftUI + TCA, documented in a [9-part blog series](https://elkraneo.com/deconstructing-reality-composer-pro-intro/) reverse-engineering RCP from document types to viewports to inspector components
-- **[Deconstructed3](https://github.com/elkraneo/Deconstructed3)** — natural successor of Deconstructed based on the next major release of RCP3
-- **[The Green Spurt](https://reality2713.com/thegreenspurt)** — spatial computing experience
-- **[Preflight](https://preflight.reality2713.com)** — OpenUSD debug tool for spatial computing pipelines with agentic capabilities
-- **Preflight27** — (WIP) Next generation Scene Debugger
 - **[Gantry](https://gantry.reality2713.com)** — Professional OpenUSD Scene Converter
 - **Gantry27** — Next generation Scene Converter ([public beta](https://testflight.apple.com/join/1MXM41Wm))
 - **Hull27** — Scene Compressor ([public beta](https://testflight.apple.com/join/2ea9SMw2))
 - **[Dunfey Hotel](https://dunfeyhotel.com)** — "WWDC as! Data" get a different viewpoint on the contents of WWDC
 - **[uncannyuse](https://github.com/elkraneo/uncannyuse)** — "Can I use?" compatibility reference for RealityKit, ARKit, Metal & hardware-gated features
+- **[Deconstructed](https://github.com/elkraneo/Deconstructed)** — open-source Reality Composer Pro clone built with SwiftUI + TCA, documented in a [9-part blog series](https://elkraneo.com/deconstructing-reality-composer-pro-intro/) reverse-engineering RCP from document types to viewports to inspector components
+- **[Deconstructed3](https://github.com/elkraneo/Deconstructed3)** — natural successor of Deconstructed based on the next major release of RCP3
+- **[The Green Spurt](https://reality2713.com/thegreenspurt)** — spatial computing experience
+- **[Preflight](https://preflight.reality2713.com)** — OpenUSD debug tool for spatial computing pipelines with agentic capabilities
+- **Preflight27** — (WIP) Next generation Scene Debugger
 
 ## 🔧 Tools & Libraries
 
