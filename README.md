@@ -20,8 +20,8 @@ Spatial computing, shaders and OpenUSD on Apple platforms, built to work for eve
 
 | Repo | Description |
 |------|-------------|
+| [Selection Effects](https://github.com/elkraneo/SelectionEffects) | Selection effects for RealityKit (& Metal), shaped like HoverEffectComponent ([write-up](https://elkraneo.com/selection-effects-realitykit/)) |
 | [lygia-metal-viewer](https://github.com/elkraneo/lygia-metal-viewer) | SwiftUI viewer for the Metal port of the LYGIA shader library: 40 live demos, playground and upstream compare (macOS, iOS, visionOS) |
-| [PostProcessOutline](https://github.com/elkraneo/PostProcessOutline) | RealityKit selection outline done with post-process effects ([write-up](https://elkraneo.com/realitykit-outline-selection/)) |
 | [zed-usd](https://github.com/elkraneo/zed-usd) | USD/USDA syntax highlighting for the Zed editor |
 | [RCPComponentDiffFixtures](https://github.com/elkraneo/RCPComponentDiffFixtures) | Fixture corpus for diff-based reverse engineering of RCP inspector components in USDA |
 | [swift-acp](https://github.com/Reality2713/swift-acp) | Agent Communication Protocol SDK for Swift |
